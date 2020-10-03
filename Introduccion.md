@@ -1,6 +1,7 @@
-# Introducción
-### Objetivos:
+# 1. Introducción:
 
-### Descripción del dominio de datos
+### 1.1 Objetivos:
 
-### Resultados deseados
+### 1.2. Descripción del dominio de datos:
+
+### 1.3. Resultados deseados:
